@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* KissPhotographyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* KissPhotographyApp.swift */; };
+		A10000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* RootView.swift */; };
+		A10000000000000000000003 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* AppEnvironment.swift */; };
+		A10000000000000000000004 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* AppRouter.swift */; };
+		A10000000000000000000005 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* AppColors.swift */; };
+		A10000000000000000000006 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* AppTypography.swift */; };
+		A10000000000000000000007 /* AppHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* AppHaptics.swift */; };
+		A10000000000000000000008 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* User.swift */; };
+		A10000000000000000000009 /* KissStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* KissStyle.swift */; };
+		A1000000000000000000000A /* ProfileContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* ProfileContext.swift */; };
+		A1000000000000000000000B /* KissCandidate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* KissCandidate.swift */; };
+		A1000000000000000000000C /* KissSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* KissSession.swift */; };
+		A1000000000000000000000D /* MockAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* MockAuthService.swift */; };
+		A1000000000000000000000E /* MockKissGenerationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* MockKissGenerationService.swift */; };
+		A1000000000000000000000F /* AuthRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000F /* AuthRepository.swift */; };
+		A10000000000000000000010 /* KissRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010 /* KissRepository.swift */; };
+		A10000000000000000000011 /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011 /* UIComponents.swift */; };
+		A10000000000000000000012 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000012 /* SplashView.swift */; };
+		A10000000000000000000013 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* OnboardingView.swift */; };
+		A10000000000000000000014 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000014 /* AuthViewModel.swift */; };
+		A10000000000000000000015 /* AuthScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000015 /* AuthScreens.swift */; };
+		A10000000000000000000016 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000016 /* HomeViewModel.swift */; };
+		A10000000000000000000017 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000017 /* HomeView.swift */; };
+		A10000000000000000000018 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* MainTabView.swift */; };
+		A10000000000000000000019 /* CreationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000019 /* CreationViewModel.swift */; };
+		A1000000000000000000001A /* PhotoCreationFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001A /* PhotoCreationFlowView.swift */; };
+		A1000000000000000000001B /* PhotoUploadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001B /* PhotoUploadView.swift */; };
+		A1000000000000000000001C /* ProcessingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001C /* ProcessingView.swift */; };
+		A1000000000000000000001D /* CandidateSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001D /* CandidateSelectionView.swift */; };
+		A1000000000000000000001E /* RankingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001E /* RankingViewModel.swift */; };
+		A1000000000000000000001F /* RankingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001F /* RankingView.swift */; };
+		A10000000000000000000020 /* GalleryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* GalleryViewModel.swift */; };
+		A10000000000000000000021 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* GalleryView.swift */; };
+		A10000000000000000000022 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* ProfileViewModel.swift */; };
+		A10000000000000000000023 /* ProfileSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* ProfileSettingsView.swift */; };
+		A10000000000000000000024 /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000024 /* CommandPaletteView.swift */; };
+		A10000000000000000000025 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000025 /* Assets.xcassets */; };
+		A10000000000000000000026 /* AuthenticationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000026 /* AuthenticationServices.framework */; };
+		A10000000000000000000027 /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000027 /* PhotosUI.framework */; };
+		A10000000000000000000028 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000040 /* PhotoLibrarySaver.swift */; };
+		A10000000000000000000029 /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000041 /* Photos.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* KissPhotographyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KissPhotographyApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* AppHaptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppHaptics.swift; sourceTree = "<group>"; };
+		B10000000000000000000008 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		B10000000000000000000009 /* KissStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KissStyle.swift; sourceTree = "<group>"; };
+		B1000000000000000000000A /* ProfileContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileContext.swift; sourceTree = "<group>"; };
+		B1000000000000000000000B /* KissCandidate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KissCandidate.swift; sourceTree = "<group>"; };
+		B1000000000000000000000C /* KissSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KissSession.swift; sourceTree = "<group>"; };
+		B1000000000000000000000D /* MockAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthService.swift; sourceTree = "<group>"; };
+		B1000000000000000000000E /* MockKissGenerationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockKissGenerationService.swift; sourceTree = "<group>"; };
+		B1000000000000000000000F /* AuthRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepository.swift; sourceTree = "<group>"; };
+		B10000000000000000000010 /* KissRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KissRepository.swift; sourceTree = "<group>"; };
+		B10000000000000000000011 /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		B10000000000000000000012 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		B10000000000000000000013 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B10000000000000000000014 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000015 /* AuthScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthScreens.swift; sourceTree = "<group>"; };
+		B10000000000000000000016 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000017 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B10000000000000000000018 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B10000000000000000000019 /* CreationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreationViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000001A /* PhotoCreationFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCreationFlowView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001B /* PhotoUploadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoUploadView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001C /* ProcessingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessingView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001D /* CandidateSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CandidateSelectionView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001E /* RankingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000001F /* RankingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingView.swift; sourceTree = "<group>"; };
+		B10000000000000000000020 /* GalleryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000021 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		B10000000000000000000022 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000023 /* ProfileSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSettingsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000024 /* CommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPaletteView.swift; sourceTree = "<group>"; };
+		B10000000000000000000025 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000000000000000000028 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000000000000000000029 /* KissPhotography.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KissPhotography.entitlements; sourceTree = "<group>"; };
+		B10000000000000000000026 /* AuthenticationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AuthenticationServices.framework; path = System/Library/Frameworks/AuthenticationServices.framework; sourceTree = SDKROOT; };
+		B10000000000000000000027 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
+		B10000000000000000000040 /* PhotoLibrarySaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibrarySaver.swift; sourceTree = "<group>"; };
+		B10000000000000000000041 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		C10000000000000000000001 /* KissPhotography.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KissPhotography.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000026 /* AuthenticationServices.framework in Frameworks */,
+				A10000000000000000000027 /* PhotosUI.framework in Frameworks */,
+				A10000000000000000000029 /* Photos.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000005 /* KissPhotography */,
+				D10000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000001 /* KissPhotography.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000005 /* KissPhotography */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* KissPhotographyApp.swift */,
+				B10000000000000000000028 /* Info.plist */,
+				B10000000000000000000029 /* KissPhotography.entitlements */,
+				D10000000000000000000007 /* Core */,
+				D10000000000000000000008 /* Models */,
+				D10000000000000000000009 /* Services */,
+				D1000000000000000000000A /* UI */,
+				D1000000000000000000000B /* Features */,
+				D1000000000000000000000C /* Utils */,
+				D1000000000000000000000D /* Resources */,
+			);
+			path = KissPhotography;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000007 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000002 /* RootView.swift */,
+				B10000000000000000000003 /* AppEnvironment.swift */,
+				D1000000000000000000000E /* Navigation */,
+				D1000000000000000000000F /* Theme */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D1000000000000000000000E /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000004 /* AppRouter.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		D1000000000000000000000F /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000005 /* AppColors.swift */,
+				B10000000000000000000006 /* AppTypography.swift */,
+				B10000000000000000000007 /* AppHaptics.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000008 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000008 /* User.swift */,
+				B10000000000000000000009 /* KissStyle.swift */,
+				B1000000000000000000000A /* ProfileContext.swift */,
+				B1000000000000000000000B /* KissCandidate.swift */,
+				B1000000000000000000000C /* KissSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000009 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000D /* MockAuthService.swift */,
+				B1000000000000000000000E /* MockKissGenerationService.swift */,
+				D10000000000000000000010 /* Repositories */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000010 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000F /* AuthRepository.swift */,
+				B10000000000000000000010 /* KissRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		D1000000000000000000000A /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000011 /* Components */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000011 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000011 /* UIComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		D1000000000000000000000B /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000012 /* Splash */,
+				D10000000000000000000013 /* Onboarding */,
+				D10000000000000000000014 /* Auth */,
+				D10000000000000000000015 /* Home */,
+				D10000000000000000000016 /* MainTab */,
+				D10000000000000000000017 /* Creation */,
+				D10000000000000000000018 /* Ranking */,
+				D10000000000000000000019 /* Gallery */,
+				D1000000000000000000001A /* Profile */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000012 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000012 /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000013 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000013 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000014 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000014 /* AuthViewModel.swift */,
+				B10000000000000000000015 /* AuthScreens.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000015 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000016 /* HomeViewModel.swift */,
+				B10000000000000000000017 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000016 /* MainTab */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000018 /* MainTabView.swift */,
+			);
+			path = MainTab;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000017 /* Creation */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000019 /* CreationViewModel.swift */,
+				B1000000000000000000001A /* PhotoCreationFlowView.swift */,
+				B1000000000000000000001B /* PhotoUploadView.swift */,
+				B1000000000000000000001C /* ProcessingView.swift */,
+				B1000000000000000000001D /* CandidateSelectionView.swift */,
+			);
+			path = Creation;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000018 /* Ranking */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000001E /* RankingViewModel.swift */,
+				B1000000000000000000001F /* RankingView.swift */,
+			);
+			path = Ranking;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000019 /* Gallery */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000020 /* GalleryViewModel.swift */,
+				B10000000000000000000021 /* GalleryView.swift */,
+			);
+			path = Gallery;
+			sourceTree = "<group>";
+		};
+		D1000000000000000000001A /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000022 /* ProfileViewModel.swift */,
+				B10000000000000000000023 /* ProfileSettingsView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		D1000000000000000000000C /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000024 /* CommandPaletteView.swift */,
+				B10000000000000000000040 /* PhotoLibrarySaver.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		D1000000000000000000000D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000025 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D10000000000000000000001 /* KissPhotography */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1000000000000000000001B /* Build configuration list for PBXNativeTarget "KissPhotography" */;
+			buildPhases = (
+				D10000000000000000000002 /* Sources */,
+				D10000000000000000000003 /* Frameworks */,
+				D1000000000000000000001C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KissPhotography;
+			productName = KissPhotography;
+			productReference = C10000000000000000000001 /* KissPhotography.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D10000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = D1000000000000000000001D /* Build configuration list for PBXProject "KissPhotography" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10000000000000000000004;
+			productRefGroup = D10000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D10000000000000000000001 /* KissPhotography */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D1000000000000000000001C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000025 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* KissPhotographyApp.swift in Sources */,
+				A10000000000000000000002 /* RootView.swift in Sources */,
+				A10000000000000000000003 /* AppEnvironment.swift in Sources */,
+				A10000000000000000000004 /* AppRouter.swift in Sources */,
+				A10000000000000000000005 /* AppColors.swift in Sources */,
+				A10000000000000000000006 /* AppTypography.swift in Sources */,
+				A10000000000000000000007 /* AppHaptics.swift in Sources */,
+				A10000000000000000000008 /* User.swift in Sources */,
+				A10000000000000000000009 /* KissStyle.swift in Sources */,
+				A1000000000000000000000A /* ProfileContext.swift in Sources */,
+				A1000000000000000000000B /* KissCandidate.swift in Sources */,
+				A1000000000000000000000C /* KissSession.swift in Sources */,
+				A1000000000000000000000D /* MockAuthService.swift in Sources */,
+				A1000000000000000000000E /* MockKissGenerationService.swift in Sources */,
+				A1000000000000000000000F /* AuthRepository.swift in Sources */,
+				A10000000000000000000010 /* KissRepository.swift in Sources */,
+				A10000000000000000000011 /* UIComponents.swift in Sources */,
+				A10000000000000000000012 /* SplashView.swift in Sources */,
+				A10000000000000000000013 /* OnboardingView.swift in Sources */,
+				A10000000000000000000014 /* AuthViewModel.swift in Sources */,
+				A10000000000000000000015 /* AuthScreens.swift in Sources */,
+				A10000000000000000000016 /* HomeViewModel.swift in Sources */,
+				A10000000000000000000017 /* HomeView.swift in Sources */,
+				A10000000000000000000018 /* MainTabView.swift in Sources */,
+				A10000000000000000000019 /* CreationViewModel.swift in Sources */,
+				A1000000000000000000001A /* PhotoCreationFlowView.swift in Sources */,
+				A1000000000000000000001B /* PhotoUploadView.swift in Sources */,
+				A1000000000000000000001C /* ProcessingView.swift in Sources */,
+				A1000000000000000000001D /* CandidateSelectionView.swift in Sources */,
+				A1000000000000000000001E /* RankingViewModel.swift in Sources */,
+				A1000000000000000000001F /* RankingView.swift in Sources */,
+				A10000000000000000000020 /* GalleryViewModel.swift in Sources */,
+				A10000000000000000000021 /* GalleryView.swift in Sources */,
+				A10000000000000000000022 /* ProfileViewModel.swift in Sources */,
+				A10000000000000000000023 /* ProfileSettingsView.swift in Sources */,
+				A10000000000000000000024 /* CommandPaletteView.swift in Sources */,
+				A10000000000000000000028 /* PhotoLibrarySaver.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E10000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E10000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E10000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KissPhotography/KissPhotography.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KissPhotography/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = photography.kiss.KissPhotography;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E10000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KissPhotography/KissPhotography.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KissPhotography/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = photography.kiss.KissPhotography;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D1000000000000000000001D /* Build configuration list for PBXProject "KissPhotography" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000000000000000000001 /* Debug */,
+				E10000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1000000000000000000001B /* Build configuration list for PBXNativeTarget "KissPhotography" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000000000000000000003 /* Debug */,
+				E10000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000000000000000000000 /* Project object */;
+}
